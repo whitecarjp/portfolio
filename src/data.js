@@ -32,7 +32,7 @@ const projectEntries = [
     type: 'RESEARCH', 
     title: 'Functional electrical stimulation assistive device', 
     description: 'Computer Engineering research exploring a finger-flexion assistive device using functional electrical stimulation.', 
-    stack: ['Embedded Systems', 'Assistive Tech', 'Research'], 
+    stack: ['Embedded Systems', 'Assistive Tech', 'Research', 'Python (ML)', 'C++'], 
     detail: 'Academic research into system design and implementation of a functional electrical stimulation-based finger flexion assistive device. Presented in an engineering research setting; do not interpret this prototype as a clinically validated medical device.' ,
     videos: [
       { src: '/videos/fes-gui.mp4', title: 'Electrode Control Interface', description: 'A walkthrough of the desktop interface we built to control the 24-electrode matrix. Each electrode in the 3×8 grid can be set to A, B, or Off with radio buttons. A layout can also be loaded from a configuration text file with Read, so a set stimulation pattern can be reused between sessions. Update shows which electrodes are active, and Clear turns them all off. An amplitude field lets the operator type in the stimulation level, and the Max button stops the stimulation signal from rising any further.'},
