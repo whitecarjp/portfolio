@@ -11,6 +11,8 @@ the updates Jp asked for:
 - The functional electrical stimulation research notes Python for machine
   learning and a hand-coded C++ machine-learning capability.
 - Technical skills include Python (machine learning) and C++.
+- AI-assisted development lists Cursor with GitHub integration, Grok, ChatGPT, and Gemini.
+- The portfolio project notes it is built and maintained with Cursor connected to GitHub.
 
 Spacing constants below were measured from the previous PDF's baselines
 so unchanged sections keep the same positions.
@@ -264,6 +266,11 @@ def story(s):
             "Programming:",
             " Python (machine learning), C++.",
         ),
+        skill_para(
+            s["skill"],
+            "AI-assisted development:",
+            " Cursor (GitHub integration), Grok, ChatGPT, Gemini.",
+        ),
         Paragraph("PROFESSIONAL EXPERIENCE", s["header"]),
         Paragraph(
             "<b>CloudConsole IT Services Inc.  |  IT Support Engineer  |  June 2023 – December 2025</b>",
@@ -399,6 +406,19 @@ def story(s):
     )
     for lines in fes:
         items.append(rich(s["bullet_nested"], *lines, bullet=bullet))
+
+    items.append(Spacer(1, EDU_GAP))
+    items.append(Paragraph("PORTFOLIO", s["header"]))
+    items.append(Paragraph("<b>Engineering Portfolio</b>", s["job"]))
+    items.append(
+        rich(
+            s["bullet"],
+            esc(
+                "Built and maintained the portfolio with Cursor connected to GitHub (branches, pull requests, and deploys)."
+            ),
+            bullet=bullet,
+        )
+    )
 
     items.append(Spacer(1, EDU_GAP))
     items.append(Paragraph("EDUCATION &amp; PROFESSIONAL DEVELOPMENT", s["header"]))
