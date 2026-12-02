@@ -11,7 +11,7 @@ the updates Jp asked for:
 - The functional electrical stimulation research notes Python for machine
   learning and a hand-coded C++ machine-learning capability.
 - Technical skills include Python (machine learning) and C++.
-- AI-assisted development lists Cursor with GitHub integration, Grok, ChatGPT, and Gemini.
+- AI-assisted development lists Cursor with GitHub integration, Grok, ChatGPT, Gemini, and VS Code.
 - The portfolio project notes it is built and maintained with Cursor connected to GitHub.
 
 Spacing constants below were measured from the previous PDF's baselines
@@ -269,7 +269,7 @@ def story(s):
         skill_para(
             s["skill"],
             "AI-assisted development:",
-            " Cursor (GitHub integration), Grok, ChatGPT, Gemini.",
+            " Cursor (GitHub integration), Grok, ChatGPT, Gemini, VS Code.",
         ),
         Paragraph("PROFESSIONAL EXPERIENCE", s["header"]),
         Paragraph(
